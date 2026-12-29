@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#EBF2EE"/>
+  <circle cx="400" cy="280" r="210" fill="#FFFFFF" fill-opacity="0.5"/>
+  <!-- Layered iced glass -->
+  <rect x="308" y="130" width="184" height="320" rx="26" fill="#FFFFFF" stroke="#CFDAD3" stroke-width="3"/>
+  <rect x="320" y="294" width="160" height="144" rx="18" fill="#F2EEE2"/>
+  <path d="M320 206 Q360 192 400 210 Q440 226 480 204 L480 302 Q435 316 400 296 Q365 280 320 304 Z" fill="#4E8F5E"/>
+  <rect x="342" y="176" width="44" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.55" transform="rotate(-12 364 195)"/>
+  <rect x="410" y="190" width="40" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.5" transform="rotate(14 430 207)"/>
+  <line x1="432" y1="78" x2="394" y2="310" stroke="#0F2749" stroke-width="8" stroke-linecap="round"/>
+</svg>
