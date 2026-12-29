@@ -187,7 +187,7 @@ export const AdminLayout: React.FC<{ children: React.ReactNode }> = ({ children 
             >
               أ
             </Link>
-            <img src="/brand/logo-navy.png" alt="أفلابن" className="h-6 w-auto object-contain" />
+            <img src="./brand/logo-navy.png" alt="أفلابن" className="h-6 w-auto object-contain" />
           </div>
 
           <div className="flex items-center gap-2 relative">

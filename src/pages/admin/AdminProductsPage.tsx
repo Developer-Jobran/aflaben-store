@@ -43,7 +43,7 @@ export const AdminProductsPage: React.FC = () => {
   const [description, setDescription] = useState('');
   const [categoryId, setCategoryId] = useState(state.categories[0]?.id ?? '');
   const [isBundle, setIsBundle] = useState(false);
-  const [imageUrl, setImageUrl] = useState('/images/prod-harazi.svg');
+  const [imageUrl, setImageUrl] = useState('./images/prod-harazi.svg');
   const [variants, setVariants] = useState<ProductVariant[]>([]);
 
   // Category modal
@@ -78,7 +78,7 @@ export const AdminProductsPage: React.FC = () => {
     setDescription('');
     setCategoryId(state.categories[0]?.id ?? '');
     setIsBundle(false);
-    setImageUrl('/images/prod-harazi.svg');
+    setImageUrl('./images/prod-harazi.svg');
     setVariants([
       {
         id: `var-${Date.now()}`,
@@ -108,7 +108,7 @@ export const AdminProductsPage: React.FC = () => {
     setDescription(p.description);
     setCategoryId(p.categoryId);
     setIsBundle(p.isBundle);
-    setImageUrl(p.images[0] ?? '/images/prod-harazi.svg');
+    setImageUrl(p.images[0] ?? './images/prod-harazi.svg');
     setVariants(JSON.parse(JSON.stringify(p.variants)));
     setProdModal(true);
   };
@@ -390,12 +390,12 @@ export const AdminProductsPage: React.FC = () => {
             <div>
               <label className={labelCls}>الصورة</label>
               <select value={imageUrl} onChange={(e) => setImageUrl(e.target.value)} className={inputCls}>
-                <option value="/images/prod-harazi.svg">كيس قهوة كحلي</option>
-                <option value="/images/prod-ethiopian.svg">كيس قهوة كريمي</option>
-                <option value="/images/prod-matcha-tin.svg">علبة ماتشا احتفالية</option>
-                <option value="/images/prod-mug-navy.svg">مج أفلابن كحلي</option>
-                <option value="/images/prod-v60.svg">طقم تقطير V60</option>
-                <option value="/images/prod-bundle-brew.svg">بكج التقطير</option>
+                <option value="./images/prod-harazi.svg">كيس قهوة كحلي</option>
+                <option value="./images/prod-ethiopian.svg">كيس قهوة كريمي</option>
+                <option value="./images/prod-matcha-tin.svg">علبة ماتشا احتفالية</option>
+                <option value="./images/prod-mug-navy.svg">مج أفلابن كحلي</option>
+                <option value="./images/prod-v60.svg">طقم تقطير V60</option>
+                <option value="./images/prod-bundle-brew.svg">بكج التقطير</option>
               </select>
             </div>
           </div>
@@ -588,7 +588,7 @@ export const AdminProductsPage: React.FC = () => {
               name: catName,
               slug: `cat-${Date.now().toString(36)}`,
               description: catDesc,
-              image: '/images/prod-harazi.svg',
+              image: './images/prod-harazi.svg',
               sortOrder: state.categories.length + 1,
               active: true,
             });

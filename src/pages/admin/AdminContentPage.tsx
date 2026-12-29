@@ -55,7 +55,7 @@ export const AdminContentPage: React.FC = () => {
   const [bEditId, setBEditId] = useState<string | undefined>();
   const [bTitle, setBTitle] = useState('');
   const [bSub, setBSub] = useState('');
-  const [bImg, setBImg] = useState('/images/banner-coffee.svg');
+  const [bImg, setBImg] = useState('./images/banner-coffee.svg');
   const [bImgWarning, setBImgWarning] = useState('');
   const [bProduct, setBProduct] = useState(''); // empty = strictly unlinked!
   const [bStart, setBStart] = useState(new Date().toISOString().slice(0, 10));
@@ -66,7 +66,7 @@ export const AdminContentPage: React.FC = () => {
     setBEditId(undefined);
     setBTitle('');
     setBSub('');
-    setBImg('/images/banner-coffee.svg');
+    setBImg('./images/banner-coffee.svg');
     setBImgWarning('');
     setBProduct('');
     setBStart(new Date().toISOString().slice(0, 10));
@@ -506,9 +506,9 @@ export const AdminContentPage: React.FC = () => {
                 <input type="file" accept="image/*" onChange={handleBannerUpload} className="hidden" />
               </label>
               {[
-                { label: 'بنر قهوة', src: '/images/banner-coffee.svg' },
-                { label: 'بنر ماتشا', src: '/images/banner-matcha.svg' },
-                { label: 'بنر شحن', src: '/images/banner-shipping.svg' },
+                { label: 'بنر قهوة', src: './images/banner-coffee.svg' },
+                { label: 'بنر ماتشا', src: './images/banner-matcha.svg' },
+                { label: 'بنر شحن', src: './images/banner-shipping.svg' },
               ].map((preset) => (
                 <button
                   key={preset.src}
@@ -597,7 +597,7 @@ export const AdminContentPage: React.FC = () => {
               categoryId: rCat,
               authorName: 'فريق أفلابن',
               prepTime: rTime,
-              image: '/images/recipe-v60.svg',
+              image: './images/recipe-v60.svg',
               ingredients: rIng.split('\n').filter(Boolean),
               tools: ['أدوات أفلابن'],
               steps: rSteps.split('\n').filter(Boolean),

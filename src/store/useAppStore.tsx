@@ -36,7 +36,7 @@ import { toBaseQuantity } from '../lib/units';
 import { calculateCartPricing, getBestDirectOfferForProduct, isFreeShippingActive } from '../lib/discounts';
 import { getItemUnitCostSAR } from '../lib/bom';
 
-const STORAGE_KEY = 'aflaben_phase2_state_v1';
+const STORAGE_KEY = 'aflaben_phase2_state_v2';
 
 function uid(prefix: string): string {
   return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`;
@@ -1107,7 +1107,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       categoryId: input.categoryId,
       authorName: input.authorName,
       prepTime: input.prepTime || '5 دقائق',
-      image: input.image || '/images/recipe-v60.svg',
+      image: input.image || './images/recipe-v60.svg',
       ingredients: input.ingredients,
       tools: input.tools,
       steps: input.steps,

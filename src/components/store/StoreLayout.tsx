@@ -68,7 +68,7 @@ export const StoreLayout: React.FC<{ children: React.ReactNode }> = ({ children 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-[70px] flex items-center justify-between gap-3">
           <Link to="/" className="flex items-center gap-3 shrink-0" aria-label="أفلابن">
             <img
-              src="/brand/logo-navy.png"
+              src="./brand/logo-navy.png"
               alt="أفلابن"
               className="h-7 sm:h-8 w-auto object-contain"
             />
@@ -113,7 +113,7 @@ export const StoreLayout: React.FC<{ children: React.ReactNode }> = ({ children 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-14 grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-2 space-y-4">
             <img
-              src="/brand/logo-white.png"
+              src="./brand/logo-white.png"
               alt="أفلابن"
               className="h-9 w-auto object-contain"
             />
