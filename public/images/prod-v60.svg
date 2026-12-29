@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#F5F3EC"/>
+  <ellipse cx="300" cy="472" rx="140" ry="22" fill="#0F2749" fill-opacity="0.14"/>
+  <!-- Server carafe -->
+  <path d="M236 286 L364 286 L396 426 Q400 458 368 458 L232 458 Q200 458 204 426 Z" fill="#FFFFFF" fill-opacity="0.7" stroke="#0F2749" stroke-opacity="0.28" stroke-width="3"/>
+  <path d="M214 388 L386 388 L394 426 Q397 454 368 454 L232 454 Q203 454 206 426 Z" fill="#6A4733" fill-opacity="0.72"/>
+  <!-- Wood collar -->
+  <path d="M230 306 L370 306 L374 338 L226 338 Z" fill="#8B6346"/>
+  <!-- Handle -->
+  <path d="M372 308 C430 308 434 398 394 402" fill="none" stroke="#0F2749" stroke-opacity="0.28" stroke-width="10" stroke-linecap="round"/>
+  <!-- V60 Cone -->
+  <path d="M188 144 L412 144 L334 274 L266 274 Z" fill="#E0EBF1" fill-opacity="0.58" stroke="#0F2749" stroke-opacity="0.32" stroke-width="3"/>
+  <line x1="226" y1="150" x2="282" y2="270" stroke="#FFFFFF" stroke-width="3" opacity="0.8"/>
+  <line x1="264" y1="150" x2="294" y2="270" stroke="#FFFFFF" stroke-width="3" opacity="0.7"/>
+  <line x1="336" y1="150" x2="306" y2="270" stroke="#FFFFFF" stroke-width="3" opacity="0.7"/>
+  <line x1="374" y1="150" x2="318" y2="270" stroke="#FFFFFF" stroke-width="3" opacity="0.8"/>
+  <rect x="234" y="272" width="132" height="16" rx="8" fill="#0F2749"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620">
+  <defs>
+    <linearGradient id="hb1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C203D"/>
+      <stop offset="55%" stop-color="#0F2749"/>
+      <stop offset="100%" stop-color="#193A68"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="22%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#E0EBF1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0F2749" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="620" fill="url(#hb1)"/>
+  <rect width="1440" height="620" fill="url(#glow1)"/>
+  <!-- Subtle concentric arcs -->
+  <circle cx="300" cy="340" r="290" fill="none" stroke="#E0EBF1" stroke-opacity="0.06" stroke-width="2"/>
+  <circle cx="300" cy="340" r="390" fill="none" stroke="#E0EBF1" stroke-opacity="0.04" stroke-width="2"/>
+  <!-- Left art composition -->
+  <g transform="translate(80,60)">
+    <rect x="112" y="88" width="214" height="356" rx="20" fill="#F2EEE2"/>
+    <rect x="112" y="388" width="214" height="56" rx="14" fill="#6A4733"/>
+    <text x="219" y="218" text-anchor="middle" fill="#0F2749" font-family="IBM Plex Sans Arabic, sans-serif" font-size="40" font-weight="700">أفلابن</text>
+    <text x="219" y="264" text-anchor="middle" fill="#6A4733" font-family="IBM Plex Sans Arabic, sans-serif" font-size="18">حبوب كاملة طازجة</text>
+    <rect x="164" y="294" width="110" height="30" rx="15" fill="#E0EBF1"/>
+    <text x="219" y="314" text-anchor="middle" fill="#0F2749" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" font-weight="700">100g • 250g • 1kg</text>
+    <!-- V60 beside bag -->
+    <path d="M352 216 L500 216 L448 310 L404 310 Z" fill="#E0EBF1" fill-opacity="0.82"/>
+    <rect x="378" y="310" width="96" height="134" rx="18" fill="#FFFFFF" fill-opacity="0.14" stroke="#E0EBF1" stroke-opacity="0.4" stroke-width="2.5"/>
+    <path d="M380 390 L472 390 L472 426 Q472 442 456 442 L396 442 Q380 442 380 426 Z" fill="#6A4733" opacity="0.85"/>
+    
+  <g transform="translate(320,456) scale(1.4)">
+    <g transform="rotate(-18 -24 6)">
+      <ellipse cx="-24" cy="6" rx="14" ry="9" fill="#3B2314"/>
+      <path d="M-36 6 Q-24 2 -12 6" stroke="#FAF9F6" stroke-width="1.4" fill="none" opacity="0.38"/>
+    </g>
+    <g transform="rotate(24 4 12)">
+      <ellipse cx="4" cy="12" rx="13" ry="8.5" fill="#3B2314" opacity="0.92"/>
+      <path d="M-7 12 Q4 16 15 12" stroke="#FAF9F6" stroke-width="1.3" fill="none" opacity="0.36"/>
+    </g>
+    <g transform="rotate(-40 28 4)">
+      <ellipse cx="28" cy="4" rx="12" ry="8" fill="#3B2314" opacity="0.88"/>
+      <path d="M18 4 Q28 0 38 4" stroke="#FAF9F6" stroke-width="1.2" fill="none" opacity="0.35"/>
+    </g>
+  </g>
+
+  </g>
+</svg>

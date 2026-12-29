@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#EEF3F6"/>
+  <ellipse cx="300" cy="476" rx="205" ry="26" fill="#0F2749" fill-opacity="0.16"/>
+  <path d="M168 176 L310 176 L320 454 Q320 468 304 468 L174 468 Q158 468 158 454 Z" fill="#F2EEE2" stroke="#D5CEBB" stroke-width="2"/>
+  <rect x="158" y="408" width="162" height="60" rx="12" fill="#0F2749"/>
+  <text x="239" y="286" text-anchor="middle" fill="#0F2749" font-family="IBM Plex Sans Arabic, sans-serif" font-size="24" font-weight="700">أفلابن</text>
+  <text x="239" y="320" text-anchor="middle" fill="#6A4733" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13">إثيوبي • 250 جم</text>
+  <!-- Navy Mug -->
+  <path d="M430 336 C476 336 476 414 426 416" fill="none" stroke="#0F2749" stroke-width="18" stroke-linecap="round"/>
+  <path d="M306 296 L432 296 L424 440 Q422 468 394 468 L344 468 Q316 468 314 440 Z" fill="#0F2749"/>
+  <ellipse cx="369" cy="296" rx="63" ry="14" fill="#E0EBF1"/>
+  <text x="369" y="394" text-anchor="middle" fill="#E0EBF1" font-family="IBM Plex Sans Arabic, sans-serif" font-size="20" font-weight="700">أفلابن</text>
+</svg>

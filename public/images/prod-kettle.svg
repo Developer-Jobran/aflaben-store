@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#F2F5F7"/>
+  <ellipse cx="300" cy="462" rx="155" ry="22" fill="#0F2749" fill-opacity="0.16"/>
+  <!-- Gooseneck spout -->
+  <path d="M214 400 C138 400 148 250 112 204 L126 196 C168 242 158 378 220 378" fill="#0F2749"/>
+  <!-- Wood handle -->
+  <path d="M388 264 C462 264 472 396 392 406" fill="none" stroke="#6A4733" stroke-width="24" stroke-linecap="round"/>
+  <!-- Kettle body -->
+  <path d="M216 254 L384 254 L402 426 Q402 448 378 448 L222 448 Q198 448 198 426 Z" fill="#0F2749"/>
+  <rect x="220" y="236" width="160" height="22" rx="8" fill="#183866"/>
+  <circle cx="300" cy="216" r="14" fill="#6A4733"/>
+  <rect x="294" y="224" width="12" height="16" fill="#6A4733"/>
+  <line x1="240" y1="274" x2="228" y2="424" stroke="#E0EBF1" stroke-opacity="0.16" stroke-width="8" stroke-linecap="round"/>
+</svg>

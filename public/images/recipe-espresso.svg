@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#E0EBF1"/>
+  <circle cx="400" cy="280" r="200" fill="#0F2749" fill-opacity="0.08"/>
+  <rect x="304" y="136" width="192" height="314" rx="28" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F2749" stroke-opacity="0.16" stroke-width="3"/>
+  <rect x="318" y="256" width="164" height="182" rx="18" fill="#F2EEE2"/>
+  <path d="M318 190 Q365 182 400 194 Q440 206 482 188 L482 268 Q430 282 400 264 Q360 248 318 270 Z" fill="#3B2114"/>
+  <!-- Orange wheel accent -->
+  <circle cx="456" cy="224" r="34" fill="#D97724" fill-opacity="0.9"/>
+  <circle cx="456" cy="224" r="26" fill="#F5A64B" fill-opacity="0.85"/>
+  <circle cx="352" cy="340" r="5" fill="#FFFFFF" fill-opacity="0.7"/>
+  <circle cx="436" cy="382" r="4" fill="#FFFFFF" fill-opacity="0.7"/>
+  <circle cx="386" cy="404" r="6" fill="#FFFFFF" fill-opacity="0.65"/>
+</svg>
